@@ -1,0 +1,40 @@
+# Z-Library 下载器配置
+
+download_dir: ~/zlib-downloads
+
+# 镜像站点（按优先级排序）
+mirrors:
+  - https://zh.z-library.se
+  - https://zh.zlib.se
+  - https://zh.z-lib.me
+  - https://zh.z-lib.is
+  - https://zh.z-lib.gs
+  - https://zh.zxxx.ru
+
+# 帐号列表（依次尝试登录）
+accounts:
+  - email: "test@example.com"
+    password: "test123"
+
+# 收藏主题
+topics:
+  - name: "人工智能基础"
+    keywords:
+      - "人工智能导论"
+      - "机器学习基础"
+      - "深度学习入门"
+    max_books: 30
+
+  - name: "Python编程"
+    keywords:
+      - "Python编程"
+      - "Python入门"
+      - "Python实战"
+    max_books: 30
+
+  - name: "系统架构"
+    keywords:
+      - "系统架构设计"
+      - "分布式系统"
+      - "微服务架构"
+    max_books: 30

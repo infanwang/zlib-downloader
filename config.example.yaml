@@ -1,0 +1,54 @@
+# Z-Library 下载器配置
+
+# 下载目录
+download_dir: ~/zlib-downloads
+
+# 搜索配置
+search:
+  max_results: 30  # 每个主题下载前30本
+  languages:       # 语言筛选
+    - Chinese
+    - English
+
+# 镜像站点（按优先级排序）
+mirrors:
+  - https://zh.z-library.se
+  - https://zh.zlibrary.se
+  - https://zh.z-lib.me
+  - https://zh.z-lib.is
+  - https://zh.z-lib.gs
+  - https://zh.z-nz.top
+  - https://zh.zxxx.ru
+
+# 帐号列表（依次尝试登录）
+accounts:
+  - email: "user1@example.com"
+    password: "password1"
+  - email: "user2@example.com"
+    password: "password2"
+
+# 收藏主题
+topics:
+  - name: "人工智能"
+    keywords:
+      - "人工智能"
+      - "机器学习"
+      - "深度学习"
+      - "自然语言处理"
+    max_books: 30
+  
+  - name: "计算机科学"
+    keywords:
+      - "计算机科学"
+      - "算法"
+      - "数据结构"
+      - "编程"
+    max_books: 30
+
+  - name: "软件工程"
+    keywords:
+      - "软件工程"
+      - "系统设计"
+      - "架构"
+      - "DevOps"
+    max_books: 30
